@@ -1,0 +1,287 @@
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f7f6f2;
+    color: #333333;
+    line-height: 1.7;
+}
+
+/* NAVIGATION BAR */
+header {
+    background-color: #ffffff;
+    padding: 18px 5%;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #426b68;
+    font-size: 25px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #638c85;
+}
+
+/* HOME PAGE */
+.hero {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background-color: #e9efeb;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #365c57;
+    margin: 10px 0;
+}
+
+.hero h2 {
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* GENERAL PAGE SECTIONS */
+.section {
+    max-width: 1050px;
+    min-height: 65vh;
+    margin: 50px auto;
+    padding: 40px 5%;
+}
+
+.section h2 {
+    color: #365c57;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.section p {
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+/* CARDS */
+.card {
+    background-color: #ffffff;
+    padding: 30px;
+    margin: 25px 0;
+    border-radius: 14px;
+    border: 1px solid #e4e7e2;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+    color: #426b68;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+/* SKILLS */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.skills-list span {
+    background-color: #e5eeea;
+    color: #365c57;
+    padding: 14px 22px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+/* TWO COLUMN SKILLS */
+.two-column-skills {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.two-column-skills span {
+    text-align: center;
+    padding: 20px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background-color: #426b68;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    margin: 8px 8px 8px 0;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #2f504c;
+}
+
+/* PREVIOUS AND NEXT PAGE BUTTONS */
+.page-navigation {
+    max-width: 1050px;
+    margin: 30px auto 60px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #365c57;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .section {
+        margin: 25px auto;
+    }
+
+    .two-column-skills {
+        grid-template-columns: 1fr;
+    }
+
+    .page-navigation {
+        padding: 0 15px;
+    }
+}
+
+/* NEW LIGHT GREY AND BLACK THEME */
+
+body {
+    background-color: #eeeeee;
+    color: #111111;
+}
+
+header {
+    background-color: #e2e2e2;
+}
+
+.logo {
+    color: #111111;
+}
+
+.nav-links a {
+    color: #111111;
+}
+
+.nav-links a:hover {
+    color: #666666;
+}
+
+.hero {
+    background-color: #eeeeee;
+}
+
+.hero h1,
+.section h2 {
+    color: #111111;
+}
+
+.card {
+    background-color: #f8f8f8;
+    color: #111111;
+    border: 1px solid #d5d5d5;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    color: #222222;
+}
+
+.skills-list span {
+    background-color: #dddddd;
+    color: #111111;
+}
+
+.btn {
+    background-color: #444444;
+    color: #ffffff;
+}
+
+.btn:hover {
+    background-color: #222222;
+}
+
+footer {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.page-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px auto 50px;
+    padding: 0 5%;
+    max-width: 1050px;
+    gap: 15px;
+}
+
+@media (max-width: 480px) {
+    .page-navigation {
+        flex-wrap: wrap;
+    }
+}
